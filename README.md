@@ -1,13 +1,15 @@
 <!-- ============================================================
   GITHUB PROFILE README — Neelima Singh
   Setup: this goes in a repo named exactly  neelima-singh07/neelima-singh07
-  ✏️ Search for "✏️" to find the few links you need to fill in
-     (LinkedIn, LeetCode username, portfolio, project repo names).
+  ✏️ Search for "✏️" to find the few spots left to fill in
+     (project descriptions for AI Resume Analyzer and Campus Catalyst).
 ============================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Neelima%20Singh&fontSize=56&fontAlignY=38&animation=fadeIn&desc=AI%20%26%20Machine%20Learning%20Engineer%20%7C%20Researcher%20%7C%20Hackathon%20Finalist&descAlignY=58&descSize=17" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:A855F7,100:EC4899&height=230&section=header&text=Neelima%20Singh&fontSize=54&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%" alt="Neelima Singh header"/>
+
+<h3>AI &amp; Machine Learning Engineer &nbsp;|&nbsp; Researcher &nbsp;|&nbsp; Hackathon Finalist</h3>
 
 <a href="https://github.com/neelima-singh07">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=760&height=50&lines=B.Tech+CSE+(AI)+%40+IGDTUW+%7C+CGPA+9.50+%F0%9F%8E%93;Published+researcher+%E2%80%94+ICAICS+2025+%F0%9F%93%84;Building+RAG+%26+LLM+systems+%F0%9F%A4%96;Top+10+%40+Paytm+AI+Hackathon+2026+%F0%9F%8F%86;700%2B+DSA+problems+solved+%F0%9F%92%AA" alt="Typing SVG" />
@@ -23,8 +25,9 @@
 
 <a href="https://www.linkedin.com/in/neelima-singh-481294318/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:singhneelima826@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://https://portfolio-neelimasingh.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white"/></a>
-<a href="https://leetcode.com/u/https://leetcode.com/u/neelimas/E"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="https://portfolio-neelimasingh.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=firefox&logoColor=white"/></a>
+<a href="https://leetcode.com/u/neelimas/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="https://codolio.com/profile/Neelima"><img src="https://img.shields.io/badge/Codolio-111827?style=for-the-badge&logoColor=white"/></a>
 
 </div>
 
@@ -117,8 +120,6 @@ class Neelima:
 
 ## 🚀 Featured Projects
 
-<!-- ✏️ Replace REPO_NAME in each link with your actual repository name -->
-
 <div align="center">
 <table>
 <tr>
@@ -131,7 +132,7 @@ Detects unusual price/volume movements (NVDA, AAPL, TSLA) with **Prophet**, Z-sc
 
 `Python` `Prophet` `Qdrant` `BM25` `RAG` `Hugging Face` `Streamlit`
 
-<a href="https://github.com/neelima-singh07/REPO_NAME"><img src="https://img.shields.io/badge/View%20Repo-7C3AED?style=for-the-badge&logo=github"/></a>
+<a href="https://github.com/neelima-singh07/AlphaShock"><img src="https://img.shields.io/badge/View%20Repo-7C3AED?style=for-the-badge&logo=github"/></a>
 
 </td>
 <td align="center" width="50%">
@@ -143,7 +144,61 @@ Autonomous, tool-calling AI teammate (GPT-4o / Gemini) that drives **Soundbox/ED
 
 `Python` `FastAPI` `WhatsApp Cloud API` `LLMs` `Multilingual NLU`
 
-<a href="https://github.com/neelima-singh07/REPO_NAME"><img src="https://img.shields.io/badge/View%20Repo-EC4899?style=for-the-badge&logo=github"/></a>
+<a href="https://github.com/archangel2006/paytm-hackathon"><img src="https://img.shields.io/badge/View%20Repo-EC4899?style=for-the-badge&logo=github"/></a>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 🏦 Finlytics
+**Financial Predictive Analytics** · 🏆 Top 50 · NatWest Code for Purpose 2026
+
+One Streamlit dashboard that brings loan default risk, borrower churn, loan-volume and credit-demand forecasting, term-deposit prediction and deposit anomaly detection together. Every prediction is explained with **SHAP waterfall plots**, and the platform adds stress testing, batch scoring, drift monitoring and exportable executive reports. Also ships with a **Next.js** web frontend.
+
+`Python` `Streamlit` `XGBoost` `Prophet` `SHAP` `Isolation Forest` `Next.js`
+
+<a href="https://github.com/neelima-singh07/Finlytics"><img src="https://img.shields.io/badge/View%20Repo-0EA5E9?style=for-the-badge&logo=github"/></a>
+
+</td>
+<td align="center" width="50%">
+
+### 🔗 SnipLink
+**URL Shortener & Analytics** · Full-stack MERN
+
+Full-stack URL shortener with **JWT authentication**, per-user link ownership, secure random short codes, optional custom aliases and `302` redirects with privacy-preserving click tracking (no IPs or fingerprints stored). Includes a daily click-trend **analytics dashboard** and a documented REST API.
+
+`React (Vite)` `Node.js` `Express` `MongoDB` `JWT`
+
+<a href="https://github.com/neelima-singh07/SnipLink"><img src="https://img.shields.io/badge/View%20Repo-10B981?style=for-the-badge&logo=github"/></a>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+### 📄 AI Resume Analyzer
+**AI-powered resume analysis**
+
+<!-- ✏️ Add 1–2 lines on what it does + the tech you used, then update the tags below -->
+Analyzes resumes with AI to give structured, actionable feedback.
+
+`Python` `AI`
+
+<a href="https://github.com/neelima-singh07/AI-Resume-Analyzer"><img src="https://img.shields.io/badge/View%20Repo-F43F5E?style=for-the-badge&logo=github"/></a>
+
+</td>
+<td align="center" width="50%">
+
+### 🎓 Campus Catalyst
+**Campus-focused project**
+
+<!-- ✏️ Add 1–2 lines on what it does + the tech you used, then update the tags below -->
+A project built for the campus community.
+
+`Project`
+
+<a href="https://github.com/neelima-singh07/campus_catalyst"><img src="https://img.shields.io/badge/View%20Repo-8B5CF6?style=for-the-badge&logo=github"/></a>
 
 </td>
 </tr>
@@ -157,7 +212,7 @@ Compared **Logistic Regression, Random Forest and XGBoost** on highly imbalanced
 
 `Python` `NumPy` `Pandas` `Scikit-learn` `XGBoost`
 
-<a href="https://github.com/neelima-singh07/REPO_NAME"><img src="https://img.shields.io/badge/View%20Repo-F59E0B?style=for-the-badge&logo=github"/></a>
+<a href="https://github.com/neelima-singh07/FraudDetection-CreditCard"><img src="https://img.shields.io/badge/View%20Repo-F59E0B?style=for-the-badge&logo=github"/></a>
 
 </td>
 <td align="center" width="50%">
@@ -188,8 +243,7 @@ Comparative study on **climate-change tweets** using RoBERTa, ELECTRA, XLNet, SV
 | 🥇 | **Paytm AI Hackathon 2026**: Top 10 of 500+ teams (built *Paytm Saathi*) |
 | 🏦 | **NatWest Code for Purpose Hackathon 2026**: Top 50 teams nationwide |
 | 📄 | **Research paper** on Sentiment Analysis on Climate Change, published at **ICAICS 2025** |
-| 🎓 | **Amazon Future Engineer Mentee@2024 |
-
+| 🎓 | **Amazon Future Engineer Mentee** (2024) |
 
 <br/>
 
@@ -199,15 +253,15 @@ Comparative study on **climate-change tweets** using RoBERTa, ELECTRA, XLNet, SV
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/LeetCode-500%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<a href="https://leetcode.com/u/neelimas/"><img src="https://img.shields.io/badge/LeetCode-500%2B%20solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 <img src="https://img.shields.io/badge/GeeksforGeeks-200%2B%20solved-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
 <img src="https://img.shields.io/badge/CodeStudio-150%2B%20solved-F97316?style=for-the-badge&logo=codingninjas&logoColor=white"/>
 <img src="https://img.shields.io/badge/Total%20DSA-700%2B-7C3AED?style=for-the-badge"/>
+<a href="https://codolio.com/profile/Neelima"><img src="https://img.shields.io/badge/Codolio-Profile-111827?style=for-the-badge"/></a>
 
 <br/><br/>
 
-<!-- ✏️ Replace YOUR_LEETCODE with your LeetCode username -->
-<img src="https://leetcard.jacoblin.cool/https://leetcode.com/u/neelimas/?theme=dark&font=Fira%20Code&ext=heatmap" width="80%" alt="leetcode stats"/>
+<a href="https://leetcode.com/u/neelimas/"><img src="https://leetcard.jacoblin.cool/neelimas?theme=dark&font=Fira%20Code&ext=heatmap" width="80%" alt="leetcode stats"/></a>
 
 </div>
 
@@ -215,40 +269,7 @@ Comparative study on **climate-change tweets** using RoBERTa, ELECTRA, XLNet, SV
 
 ---
 
-## 📊 GitHub Stats
 
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=neelima-singh07&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=neelima-singh07&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="top langs"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=neelima-singh07&theme=radical&hide_border=true" alt="streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=neelima-singh07&theme=react-dark&hide_border=true&area=true&custom_title=Contribution%20Graph" alt="activity graph" width="95%"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=neelima-singh07&theme=radical&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="trophies"/>
-
-</div>
-
-<br/>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/neelima-singh07/neelima-singh07/output/github-contribution-grid-snake-dark.svg" alt="snake animation" width="100%"/>
-</div>
-
-<br/>
-
----
 
 ## 🤝 Let's Connect
 
@@ -256,7 +277,7 @@ Comparative study on **climate-change tweets** using RoBERTa, ELECTRA, XLNet, SV
 
 I'm open to **internships, research collaborations and open-source contributions** in ML, NLP and applied AI.
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/Let's%20Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+<a href="https://www.linkedin.com/in/neelima-singh-481294318/"><img src="https://img.shields.io/badge/Let's%20Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/></a>
 <a href="mailto:singhneelima826@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 <br/><br/>
@@ -267,7 +288,7 @@ I'm open to **internships, research collaborations and open-source contributions
 
 **⭐ If you like my work, drop a star on my repos!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:A855F7,100:6D28D9&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
 
